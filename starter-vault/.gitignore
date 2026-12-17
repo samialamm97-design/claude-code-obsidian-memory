@@ -1,0 +1,4 @@
+# Keep Obsidian's personal window state out of git
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
